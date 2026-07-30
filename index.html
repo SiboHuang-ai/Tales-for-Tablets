@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#092b46">
+  <title>Johnny Builds to Mars — Parker & Pine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Parker and Pine home">
+      <span class="brand-mark">P<span>&</span>P</span>
+      <span class="brand-name">Parker <i>&</i> Pine</span>
+    </a>
+    <button class="sound-button on" id="soundButton" aria-label="Turn sound off"><span>♫</span> Sound on</button>
+  </header>
+
+  <main>
+    <section class="cover" id="cover" aria-label="Book cover">
+      <div class="cover-stars" aria-hidden="true"></div>
+      <div class="cover-stage">
+        <div class="physical-book">
+          <img src="assets/johnny-cover-v2.png" alt="Johnny and his skeptical dog beside a homemade rocket under a starry sky">
+          <div class="book-cover-copy">
+            <p class="eyebrow">A Parker & Pine story</p>
+            <h1>Johnny Builds<br><em>to Mars</em></h1>
+            <p class="byline">Written for curious explorers</p>
+          </div>
+          <div class="book-edge"></div>
+        </div>
+        <div class="cover-action">
+          <p>A homemade rocket. A very long trip.<br>Not nearly enough snacks.</p>
+          <button class="open-book" id="openBook">
+            <span class="open-icon">✦</span>
+            Read the story
+            <span class="arrow">→</span>
+          </button>
+        </div>
+      </div>
+      <button class="cover-star star-one" aria-label="Twinkle star">✦</button>
+      <button class="cover-star star-two" aria-label="Twinkle star">✦</button>
+    </section>
+
+    <section class="reader" id="reader" hidden>
+      <div class="reader-top">
+        <button class="back-cover" id="backCover">‹ Book shelf</button>
+        <div class="chapter-label" id="chapterLabel">The Big Idea</div>
+        <div class="page-count" id="pageCount">1 of 7</div>
+      </div>
+
+      <div class="book-shell">
+        <button class="nav-arrow prev" id="prevPage" aria-label="Previous page">‹</button>
+        <div class="book" id="book" aria-live="polite">
+          <img class="spread-art" id="spreadArt" src="" alt="">
+          <div class="book-spine"></div>
+          <article class="page left-page" id="leftPage"></article>
+          <article class="page right-page" id="rightPage"></article>
+        </div>
+        <button class="nav-arrow next" id="nextPage" aria-label="Next page">›</button>
+      </div>
+
+      <div class="reader-bottom">
+        <div class="progress-track" id="progressTrack" aria-label="Story progress"></div>
+        <p class="play-hint" id="playHint"><span>☝</span> Tap the glowing things!</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
